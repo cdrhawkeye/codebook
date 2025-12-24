@@ -1,4 +1,3 @@
-import { toast } from "react-toastify";
 import { useNavigate, Link } from "react-router-dom";
 import { login } from "../services";
 import { showError, useTitle } from "../hooks";
